@@ -49,12 +49,20 @@
                 "entitlements": [],
                 "privacy": {}
             },
-            "version": "1.3.3",
+            "version": "1.3.4",
             "versionDate": "2026-11-27",
-            "versionDescription": "- **Actualización más clara:**\n- **Nuevos destinos de descarga:**\n- **Compatibilidad con ToDus Auth:**\n- **Descargas y VPN:** si se detecta una VPN, se cancelan las tareas pendientes y activas y no se permiten nuevas descargas mientras siga conectada. Las tareas canceladas no se reanudan automáticamente al desconectarla.",
-            "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.3/udyat-downloader-ios.ipa",
-            "size": 9460502,
+            "versionDescription": "- **Archivos en la nube siempre disponibles:**\n- **Borrado coordinado con el servidor:**\n- **Carpeta de descargas más limpia:**",
+            "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.4/udyat-downloader-ios.ipa",
+            "size": 9463684,
             "versions": [
+                {
+                    "version": "1.3.4",
+                    "date": "2026-11-27",
+                    "localizedDescription": "- **Archivos en la nube siempre disponibles:**\n- **Borrado coordinado con el servidor:**\n- **Carpeta de descargas más limpia:**",
+                    "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.4/udyat-downloader-ios.ipa",
+                    "size": 9463684,
+                    "minOSVersion": "14.0"
+                },
                 {
                     "version": "1.3.3",
                     "date": "2026-11-27",
