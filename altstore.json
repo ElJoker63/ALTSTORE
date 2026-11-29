@@ -49,12 +49,20 @@
                 "entitlements": [],
                 "privacy": {}
             },
-            "version": "1.3.4",
-            "versionDate": "2026-11-27",
-            "versionDescription": "- **Archivos en la nube siempre disponibles:**\n- **Borrado coordinado con el servidor:**\n- **Carpeta de descargas más limpia:**",
-            "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.4/udyat-downloader-ios.ipa",
-            "size": 9463684,
+            "version": "1.3.5",
+            "versionDate": "2026-11-29",
+            "versionDescription": "- **Archivos en la nube más rápidos y claros**\n- **Continuidad al abrir archivos desde Telegram**\n- **Velocidad estable al reanudar**",
+            "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.5/udyat-downloader-ios.ipa",
+            "size": 9476378,
             "versions": [
+                {
+                    "version": "1.3.5",
+                    "date": "2026-11-29",
+                    "localizedDescription": "- **Archivos en la nube más rápidos y claros**\n- **Continuidad al abrir archivos desde Telegram**\n- **Velocidad estable al reanudar**",
+                    "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.5/udyat-downloader-ios.ipa",
+                    "size": 9476378,
+                    "minOSVersion": "14.0"
+                },
                 {
                     "version": "1.3.4",
                     "date": "2026-11-27",
