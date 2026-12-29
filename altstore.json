@@ -49,12 +49,20 @@
                 "entitlements": [],
                 "privacy": {}
             },
-            "version": "1.3.6",
-            "versionDate": "2026-12-12",
-            "versionDescription": "- **Los enlaces y archivos `.udyat` dejan de confundirse con el nombre de la web**\n- **Archivos en la nube más rápidos y claros**\n- **Continuidad al abrir archivos desde Telegram**\n- **Velocidad estable al reanudar**",
-            "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.6/udyat-downloader-ios.ipa",
-            "size": 9469902,
+            "version": "1.3.7",
+            "versionDate": "2026-12-29",
+            "versionDescription": "- **Los enlaces y archivos `.udyat` dejan de confundirse con el nombre de la web**\n- **Archivos en la nube más rápidos y claros**\n- **Continuidad al abrir archivos desde Telegram**\n- **Velocidad estable al reanudar**\n- **Conexión directa con ToDus por dominio, sin direcciones IP fijas**",
+            "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.7/udyat-downloader-ios.ipa",
+            "size": 9471504,
             "versions": [
+                {
+                    "version": "1.3.7",
+                    "date": "2026-12-29",
+                    "localizedDescription": "- **Los enlaces y archivos `.udyat` dejan de confundirse con el nombre de la web**\n- **Archivos en la nube más rápidos y claros**\n- **Continuidad al abrir archivos desde Telegram**\n- **Velocidad estable al reanudar**\n- **Conexión directa con ToDus por dominio, sin direcciones IP fijas**",
+                    "downloadURL": "https://github.com/ElJoker63/UDYATDL/releases/download/v1.3.7/udyat-downloader-ios.ipa",
+                    "size": 9471504,
+                    "minOSVersion": "14.0"
+                },
                 {
                     "version": "1.3.6",
                     "date": "2026-12-12",
