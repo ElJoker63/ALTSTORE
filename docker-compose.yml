@@ -15,14 +15,16 @@ services:
   # Genera los datos anisette que SideStore necesita para firmar/refrescar.
   # Nunca recibe Apple IDs ni credenciales de usuarios.
   # Los usuarios lo configuran en SideStore -> Settings -> Anisette Servers.
+  # Se usa la imagen oficial precompilada en lugar de build por contexto git
+  # remoto (BuildKit en Coolify fallaba con "fatal: bad config line 1 in file /dev/null").
   anisette:
-    build:
-      context: https://github.com/Dadoum/anisette-v3-server.git
+    image: dadoum/anisette-v3-server:latest
+    pull_policy: always
     restart: unless-stopped
     expose:
       - "6969"
     volumes:
-      - anisette-data:/opt/provision
+      - anisette-data:/home/Alcoholic/.config/anisette-v3/lib
 
 volumes:
   anisette-data:
